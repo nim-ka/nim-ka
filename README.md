@@ -1,4 +1,4 @@
-Hey! I'm Alex, a.k.a. nim. I'm a hobbyist programmer in the US interested in embedded software.
+Hey! I'm Alex, a.k.a. nim. I'm a software engineer in the US with professional experience in embedded systems and payment rails.
 
 I'm currently 21 years old. I'm transgender and go by she/they pronouns. I'm in my 4th year at university majoring in computer science and minoring in computer engineering, math, and linguistics.
 
@@ -8,7 +8,7 @@ The best way to contact me is at my email or over Discord at nim#6398.
 
 My other socials are listed on the site. Feel free to reach out!
 
-If you're here because of Advent of Code, here are my 2022 stats:
+If you're here because of Advent of Code 2022, here are my stats for that year:
 
 | Day | P1 Time | P1 Rank | P1 Score | P2 Time | P2 Rank | P2 Score | Cumulative Score |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
